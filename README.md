@@ -24,7 +24,7 @@ Neste tutorial, o leitor aprenderá, passo a passo, como a plataforma VolWeb pod
 
 Para fazer o deploy do VolWeb no seu laboratório, você precisa entender seus diferentes componentes. A imagem abaixo fornece uma visão ampla das tecnologias e protocolos envolvidos.
 
-*[Imagem]*
+![Diagrama de Arquitetura do VolWeb](https://i.postimg.cc/pdDDhQzT/Copilot-20260319-214520-(1).png)
 
 ### Requisitos
 Primeiro, você precisará dos seguintes requisitos:
